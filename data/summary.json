@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-28T13:15:44Z",
+  "generated_at_utc": "2026-11-29T13:23:46Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -24,9 +24,9 @@
     },
     {
       "listing_id": "newegg-rtx5070ti",
-      "price_usd": 1549.99,
-      "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "price_usd": null,
+      "availability": "unknown",
+      "previous_check_change_usd": null
     },
     {
       "listing_id": "bestbuy-rx9070xt",
@@ -175,7 +175,7 @@
     {
       "listing_id": "microcenter-pny-rtx5070ti-oc",
       "price_usd": 1399.99,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "previous_check_change_usd": 0.0
     },
     {
@@ -224,7 +224,7 @@
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
       "price_usd": 1499.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 20.0
+      "previous_check_change_usd": 0.0
     }
   ]
 }
