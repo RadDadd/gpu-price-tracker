@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-29T13:23:46Z",
+  "generated_at_utc": "2026-11-30T13:23:56Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
     {
       "listing_id": "microcenter-rx9070xt",
       "price_usd": 899.99,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "previous_check_change_usd": 0.0
     },
     {
@@ -205,7 +205,7 @@
     {
       "listing_id": "microcenter-powercolor-rx9060xt-reaper",
       "price_usd": 599.99,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "previous_check_change_usd": 0.0
     },
     {
