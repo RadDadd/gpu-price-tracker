@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-02T13:23:39Z",
+  "generated_at_utc": "2026-12-03T13:17:19Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -32,13 +32,13 @@
       "listing_id": "bestbuy-rx9070xt",
       "price_usd": 1034.99,
       "availability": "in_stock",
-      "previous_check_change_usd": -15.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bestbuy-rtx5070ti",
       "price_usd": 1369.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 200.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-rx9070xt",
@@ -62,13 +62,13 @@
       "listing_id": "newegg-rtx5080",
       "price_usd": 2299.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 100.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bestbuy-rtx5080",
       "price_usd": 1899.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 200.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-rtx5080",
@@ -116,7 +116,7 @@
       "listing_id": "bestbuy-rtx5060ti",
       "price_usd": 789.99,
       "availability": "in_stock",
-      "previous_check_change_usd": -10.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-rtx5060ti",
@@ -140,7 +140,7 @@
       "listing_id": "bestbuy-rtx5070",
       "price_usd": 899.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 100.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-rtx5070",
@@ -175,7 +175,7 @@
     {
       "listing_id": "microcenter-pny-rtx5070ti-oc",
       "price_usd": 1459.99,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "previous_check_change_usd": 0.0
     },
     {
@@ -218,7 +218,7 @@
       "listing_id": "bestbuy-pny-rtx5070ti-oc",
       "price_usd": 1499.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 20.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
