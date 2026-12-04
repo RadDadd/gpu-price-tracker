@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-03T13:17:19Z",
+  "generated_at_utc": "2026-12-04T13:22:45Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -30,9 +30,9 @@
     },
     {
       "listing_id": "bestbuy-rx9070xt",
-      "price_usd": 1034.99,
+      "price_usd": 1049.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": 15.0
     },
     {
       "listing_id": "bestbuy-rtx5070ti",
@@ -126,15 +126,15 @@
     },
     {
       "listing_id": "microcenter-rtx5070",
-      "price_usd": 999.99,
+      "price_usd": 1049.99,
       "availability": "out_of_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": 50.0
     },
     {
       "listing_id": "newegg-rtx5070",
-      "price_usd": null,
-      "availability": "unknown",
-      "previous_check_change_usd": null
+      "price_usd": 919.99,
+      "availability": "out_of_stock",
+      "previous_check_change_usd": 20.0
     },
     {
       "listing_id": "bestbuy-rtx5070",
@@ -174,9 +174,9 @@
     },
     {
       "listing_id": "microcenter-pny-rtx5070ti-oc",
-      "price_usd": 1459.99,
+      "price_usd": 1429.99,
       "availability": "out_of_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -30.0
     },
     {
       "listing_id": "microcenter-msi-rtx5060-ventus-oc",
@@ -186,15 +186,15 @@
     },
     {
       "listing_id": "microcenter-pny-rtx5060ti-oc",
-      "price_usd": 769.99,
+      "price_usd": 729.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -40.0
     },
     {
       "listing_id": "microcenter-pny-rtx5070-oc",
-      "price_usd": 999.99,
+      "price_usd": 1049.99,
       "availability": "out_of_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": 50.0
     },
     {
       "listing_id": "microcenter-pny-rtx5080-slim-oc",
@@ -205,7 +205,7 @@
     {
       "listing_id": "microcenter-powercolor-rx9060xt-reaper",
       "price_usd": 699.99,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "previous_check_change_usd": 0.0
     },
     {
