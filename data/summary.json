@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-12T13:23:04Z",
+  "generated_at_utc": "2026-12-13T13:23:41Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -84,9 +84,9 @@
     },
     {
       "listing_id": "newegg-rtx5060",
-      "price_usd": 499.99,
-      "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "price_usd": null,
+      "availability": "unknown",
+      "previous_check_change_usd": null
     },
     {
       "listing_id": "bestbuy-rtx5060",
@@ -218,7 +218,7 @@
       "listing_id": "bestbuy-pny-rtx5070ti-oc",
       "price_usd": 1399.99,
       "availability": "in_stock",
-      "previous_check_change_usd": -100.0
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
