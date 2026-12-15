@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-14T13:22:24Z",
+  "generated_at_utc": "2026-12-15T13:19:23Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -24,9 +24,9 @@
     },
     {
       "listing_id": "newegg-rtx5070ti",
-      "price_usd": 1549.99,
-      "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "price_usd": null,
+      "availability": "unknown",
+      "previous_check_change_usd": null
     },
     {
       "listing_id": "bestbuy-rx9070xt",
@@ -54,15 +54,15 @@
     },
     {
       "listing_id": "microcenter-rtx5080",
-      "price_usd": 1979.99,
+      "price_usd": 1879.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -100.0
     },
     {
       "listing_id": "newegg-rtx5080",
-      "price_usd": 2179.99,
+      "price_usd": 1949.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -230.0
     },
     {
       "listing_id": "bestbuy-rtx5080",
@@ -84,9 +84,9 @@
     },
     {
       "listing_id": "newegg-rtx5060",
-      "price_usd": null,
-      "availability": "unknown",
-      "previous_check_change_usd": null
+      "price_usd": 499.99,
+      "availability": "in_stock",
+      "previous_check_change_usd": 0.0
     },
     {
       "listing_id": "bestbuy-rtx5060",
@@ -102,9 +102,9 @@
     },
     {
       "listing_id": "microcenter-rtx5060ti",
-      "price_usd": 829.99,
+      "price_usd": 769.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -60.0
     },
     {
       "listing_id": "newegg-rtx5060ti",
@@ -186,9 +186,9 @@
     },
     {
       "listing_id": "microcenter-pny-rtx5060ti-oc",
-      "price_usd": 769.99,
+      "price_usd": 849.99,
       "availability": "out_of_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": 80.0
     },
     {
       "listing_id": "microcenter-pny-rtx5070-oc",
@@ -210,20 +210,20 @@
     },
     {
       "listing_id": "microcenter-powercolor-rx9070xt-reaper",
-      "price_usd": 1149.99,
+      "price_usd": 969.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -180.0
     },
     {
       "listing_id": "bestbuy-pny-rtx5070ti-oc",
-      "price_usd": 1399.99,
+      "price_usd": 1499.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": 100.0
     },
     {
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
       "price_usd": 1699.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "previous_check_change_usd": 0.0
     }
   ]
