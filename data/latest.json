@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T13:17:20Z",
+  "generated_at_utc": "2026-12-23T13:14:11Z",
   "status": "partial",
   "listings": [
     {
       "listing_id": "microcenter-rx9070xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:28Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:11Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rx9070xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rx9070xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-fe9af3c28f8b0567402b",
         "listing_id": "microcenter-rx9070xt",
         "card_id": "gigabyte-rx9070xt-gaming-oc",
@@ -20,8 +20,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:28Z",
-        "price_checked_at_utc": "2026-12-22T13:16:34Z",
+        "attempted_at_utc": "2026-12-23T13:13:11Z",
+        "price_checked_at_utc": "2026-12-23T13:13:17Z",
         "collection_status": "success",
         "price_usd": 1199.99,
         "currency": "USD",
@@ -34,17 +34,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "d1667ba2070a2adf9d8a41f6ed06a7dcee511bc4c957a57fc2ccab77419ec951"
+        "source_sha256": "d7b45b5d03312dbdd3c8bf1035dc33be0cfe3dcc6c8510e99b1d2d9de73ba7f4"
       }
     },
     {
       "listing_id": "microcenter-rtx5070ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:28Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:11Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rtx5070ti",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rtx5070ti",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-a2abb5e18df7a38c9f8d",
         "listing_id": "microcenter-rtx5070ti",
         "card_id": "gigabyte-rtx5070ti-windforce-oc",
@@ -54,8 +54,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:28Z",
-        "price_checked_at_utc": "2026-12-22T13:16:34Z",
+        "attempted_at_utc": "2026-12-23T13:13:11Z",
+        "price_checked_at_utc": "2026-12-23T13:13:17Z",
         "collection_status": "success",
         "price_usd": 1549.99,
         "currency": "USD",
@@ -68,17 +68,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "c7a1ce9da537dcf7d8d77eea0542a94b7048769ce85ca474fafc5b1d4a92a587"
+        "source_sha256": "b04f90e25c317917c72509a690b1184ab74257b4042af26463995432b8cbf64e"
       }
     },
     {
       "listing_id": "newegg-rx9070xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:28Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:11Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:newegg-rx9070xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:newegg-rx9070xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-6d8fa25b91da21af55d7",
         "listing_id": "newegg-rx9070xt",
         "card_id": "gigabyte-rx9070xt-gaming-oc",
@@ -88,8 +88,8 @@
         "seller": "Newegg",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:28Z",
-        "price_checked_at_utc": "2026-12-22T13:16:37Z",
+        "attempted_at_utc": "2026-12-23T13:13:11Z",
+        "price_checked_at_utc": "2026-12-23T13:13:17Z",
         "collection_status": "success",
         "price_usd": 1049.99,
         "currency": "USD",
@@ -106,13 +106,13 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "e9793c6f4aacb48acf484c649c7114f304961a31fe3f98530154e47f95998381",
+        "source_sha256": "9e0fe1d00c760b2d4e165708c6aeb06c559515979f318b81ca4a28222f80e8c9",
         "observed_seller": "Newegg"
       }
     },
     {
       "listing_id": "newegg-rtx5070ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:28Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:11Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -151,12 +151,12 @@
     },
     {
       "listing_id": "bestbuy-rx9070xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:34Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:17Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rx9070xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rx9070xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-6839e1da3703f7ad216f",
         "listing_id": "bestbuy-rx9070xt",
         "card_id": "gigabyte-rx9070xt-gaming-oc",
@@ -166,8 +166,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:34Z",
-        "price_checked_at_utc": "2026-12-22T13:16:39Z",
+        "attempted_at_utc": "2026-12-23T13:13:17Z",
+        "price_checked_at_utc": "2026-12-23T13:13:21Z",
         "collection_status": "success",
         "price_usd": 1049.99,
         "currency": "USD",
@@ -180,17 +180,17 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "273500fdfae57d172f0db497b0f827a4d4fa4ea98edd548b45862999516cc225"
+        "source_sha256": "6c36c73ecfd1bcd401d005bbc1910bee91ae48db6f0082265585956998d6af70"
       }
     },
     {
       "listing_id": "bestbuy-rtx5070ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:34Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:17Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rtx5070ti",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rtx5070ti",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-337681a192c05a91bfa6",
         "listing_id": "bestbuy-rtx5070ti",
         "card_id": "gigabyte-rtx5070ti-windforce-oc",
@@ -200,8 +200,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:34Z",
-        "price_checked_at_utc": "2026-12-22T13:16:39Z",
+        "attempted_at_utc": "2026-12-23T13:13:17Z",
+        "price_checked_at_utc": "2026-12-23T13:13:20Z",
         "collection_status": "success",
         "price_usd": 1369.99,
         "currency": "USD",
@@ -214,12 +214,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "e642e9118ac6cebbf994200df6870d1b0cd7119bfacb6a89a065f0079333c736"
+        "source_sha256": "062dab350e2582d5d8c3c220e22eba07d42dac7b6367f888d4b41f2172092237"
       }
     },
     {
       "listing_id": "bhphoto-rx9070xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:37Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:17Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -253,7 +253,7 @@
     },
     {
       "listing_id": "bhphoto-rtx5070ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:37Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:17Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -287,12 +287,12 @@
     },
     {
       "listing_id": "microcenter-rtx5080",
-      "last_attempt_at_utc": "2026-12-22T13:16:39Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:20Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rtx5080",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rtx5080",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-3dfe38e3e33f48452cda",
         "listing_id": "microcenter-rtx5080",
         "card_id": "gigabyte-rtx5080-windforce-oc",
@@ -302,8 +302,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:39Z",
-        "price_checked_at_utc": "2026-12-22T13:16:42Z",
+        "attempted_at_utc": "2026-12-23T13:13:20Z",
+        "price_checked_at_utc": "2026-12-23T13:13:25Z",
         "collection_status": "success",
         "price_usd": 1979.99,
         "currency": "USD",
@@ -312,16 +312,16 @@
         "coupon": null,
         "rebate": null,
         "availability": "in_stock",
-        "stock_quantity_display": "17",
+        "stock_quantity_display": "14",
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "b626608ef1e5216e0566670a55abb205e538a7ea9e3b8911f64c795f85ebfae4"
+        "source_sha256": "fae413cc410a9ea23add8adf0efb25ce43edb985b128d0bf4bbaf55be1476562"
       }
     },
     {
       "listing_id": "newegg-rtx5080",
-      "last_attempt_at_utc": "2026-12-22T13:16:39Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:21Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -360,12 +360,12 @@
     },
     {
       "listing_id": "bestbuy-rtx5080",
-      "last_attempt_at_utc": "2026-12-22T13:16:42Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:25Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rtx5080",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rtx5080",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-bd9f2b2b53f2a83dc6db",
         "listing_id": "bestbuy-rtx5080",
         "card_id": "gigabyte-rtx5080-windforce-oc",
@@ -375,8 +375,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:42Z",
-        "price_checked_at_utc": "2026-12-22T13:16:46Z",
+        "attempted_at_utc": "2026-12-23T13:13:25Z",
+        "price_checked_at_utc": "2026-12-23T13:13:29Z",
         "collection_status": "success",
         "price_usd": 1899.99,
         "currency": "USD",
@@ -389,12 +389,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "51ca030647ccd1d45e1babdaf78c496183cbe6e6daa13df65214242ec9c39f3e"
+        "source_sha256": "0a567a6070a2595694e66e6e469483e8bdcd3d12f071b57212ad4afefaf49486"
       }
     },
     {
       "listing_id": "bhphoto-rtx5080",
-      "last_attempt_at_utc": "2026-12-22T13:16:44Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:28Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -428,12 +428,12 @@
     },
     {
       "listing_id": "microcenter-rtx5060",
-      "last_attempt_at_utc": "2026-12-22T13:16:44Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:28Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rtx5060",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rtx5060",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-3d884a0b82f99d2c4069",
         "listing_id": "microcenter-rtx5060",
         "card_id": "gigabyte-rtx5060-windforce-oc",
@@ -443,8 +443,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:44Z",
-        "price_checked_at_utc": "2026-12-22T13:16:47Z",
+        "attempted_at_utc": "2026-12-23T13:13:28Z",
+        "price_checked_at_utc": "2026-12-23T13:13:30Z",
         "collection_status": "success",
         "price_usd": 499.99,
         "currency": "USD",
@@ -457,17 +457,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "20478bcc758829afc5338e3dc5ac9b0bfcd8d90a4d3d3d9057fe6ec06d23413c"
+        "source_sha256": "1e7dd699e6da53cfb05f815c6e4b62cc26b9aae9ae1b0516f31c5c3e34e26bd4"
       }
     },
     {
       "listing_id": "newegg-rtx5060",
-      "last_attempt_at_utc": "2026-12-22T13:16:44Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:28Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:newegg-rtx5060",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:newegg-rtx5060",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-e2b3137f445e49323529",
         "listing_id": "newegg-rtx5060",
         "card_id": "gigabyte-rtx5060-windforce-oc",
@@ -477,8 +477,8 @@
         "seller": "Newegg",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:44Z",
-        "price_checked_at_utc": "2026-12-22T13:16:50Z",
+        "attempted_at_utc": "2026-12-23T13:13:28Z",
+        "price_checked_at_utc": "2026-12-23T13:13:33Z",
         "collection_status": "success",
         "price_usd": 499.99,
         "currency": "USD",
@@ -491,18 +491,18 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "961b2f1d4c600a7966de322ace7a39f2334a06fff15ab0eae7bd7c005fa9dcba",
+        "source_sha256": "0fc5e79620f6302be3d81fed5cb97d1f9410c2ae1fec12d1053320bef2f6e870",
         "observed_seller": "Newegg"
       }
     },
     {
       "listing_id": "bestbuy-rtx5060",
-      "last_attempt_at_utc": "2026-12-22T13:16:46Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:29Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rtx5060",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rtx5060",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-1c1118f3c36fa3b80825",
         "listing_id": "bestbuy-rtx5060",
         "card_id": "gigabyte-rtx5060-windforce-oc",
@@ -512,8 +512,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:46Z",
-        "price_checked_at_utc": "2026-12-22T13:16:49Z",
+        "attempted_at_utc": "2026-12-23T13:13:29Z",
+        "price_checked_at_utc": "2026-12-23T13:13:34Z",
         "collection_status": "success",
         "price_usd": 459.99,
         "currency": "USD",
@@ -526,12 +526,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "c0b97724b9450f0329fcd620081535a125dd1d52df2147f8f318059770162e85"
+        "source_sha256": "73c220f6056605a85b9f15b44836c3dc5d4b5bd779f75c4c40f8bbe3e3f008db"
       }
     },
     {
       "listing_id": "bhphoto-rtx5060",
-      "last_attempt_at_utc": "2026-12-22T13:16:47Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:30Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -565,9 +565,9 @@
     },
     {
       "listing_id": "microcenter-rtx5060ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:49Z",
-      "last_attempt_status": "success",
-      "stale": false,
+      "last_attempt_at_utc": "2026-12-23T13:13:33Z",
+      "last_attempt_status": "identity_mismatch",
+      "stale": true,
       "last_successful_observation": {
         "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rtx5060ti",
         "run_id": "scheduled-20261222T131720Z-d654d2c2",
@@ -599,12 +599,12 @@
     },
     {
       "listing_id": "newegg-rtx5060ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:49Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:34Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:newegg-rtx5060ti",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:newegg-rtx5060ti",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-267dcc18bd8be7712037",
         "listing_id": "newegg-rtx5060ti",
         "card_id": "gigabyte-rtx5060ti-windforce-oc",
@@ -614,8 +614,8 @@
         "seller": "Newegg",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:49Z",
-        "price_checked_at_utc": "2026-12-22T13:16:55Z",
+        "attempted_at_utc": "2026-12-23T13:13:34Z",
+        "price_checked_at_utc": "2026-12-23T13:13:41Z",
         "collection_status": "success",
         "price_usd": 829.99,
         "currency": "USD",
@@ -628,18 +628,18 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "108f30b3b365b231d9d731b6b05069455a70e54a21fa48f7050c374fc6da340e",
+        "source_sha256": "d611d3546acc4786d554dd294a5b339430635a6f6ab0a736be48011b497d87d8",
         "observed_seller": "Newegg"
       }
     },
     {
       "listing_id": "bestbuy-rtx5060ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:50Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:34Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rtx5060ti",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rtx5060ti",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-1236f0fc60caf7443a38",
         "listing_id": "bestbuy-rtx5060ti",
         "card_id": "gigabyte-rtx5060ti-windforce-oc",
@@ -649,8 +649,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:50Z",
-        "price_checked_at_utc": "2026-12-22T13:16:53Z",
+        "attempted_at_utc": "2026-12-23T13:13:34Z",
+        "price_checked_at_utc": "2026-12-23T13:13:43Z",
         "collection_status": "success",
         "price_usd": 799.99,
         "currency": "USD",
@@ -663,12 +663,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "28b1f4a05ab50dd489710905f0655c56b21600c37fa94c44315a4403e832eccd"
+        "source_sha256": "69ba3c3d06d9b96ea4466bc93fd23772a1123300feca6101b1928d3cdd187a4e"
       }
     },
     {
       "listing_id": "bhphoto-rtx5060ti",
-      "last_attempt_at_utc": "2026-12-22T13:16:51Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:36Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -702,12 +702,12 @@
     },
     {
       "listing_id": "microcenter-rtx5070",
-      "last_attempt_at_utc": "2026-12-22T13:16:52Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:36Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rtx5070",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rtx5070",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-c14d5cc00504ded282f8",
         "listing_id": "microcenter-rtx5070",
         "card_id": "gigabyte-rtx5070-windforce-oc",
@@ -717,8 +717,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:52Z",
-        "price_checked_at_utc": "2026-12-22T13:16:55Z",
+        "attempted_at_utc": "2026-12-23T13:13:36Z",
+        "price_checked_at_utc": "2026-12-23T13:13:41Z",
         "collection_status": "success",
         "price_usd": 1049.99,
         "currency": "USD",
@@ -731,12 +731,12 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "ef1bce0c0bb9c3ac1f833a9dc69973088e9daa1cd5295e25547a7a06d9bbc76e"
+        "source_sha256": "a649051e17bcd339570c72129381900179aaf4700cc3013e936abe909bcff7eb"
       }
     },
     {
       "listing_id": "newegg-rtx5070",
-      "last_attempt_at_utc": "2026-12-22T13:16:53Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:41Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -771,12 +771,12 @@
     },
     {
       "listing_id": "bestbuy-rtx5070",
-      "last_attempt_at_utc": "2026-12-22T13:16:55Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:41Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rtx5070",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rtx5070",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-1902e933452bd4d9e997",
         "listing_id": "bestbuy-rtx5070",
         "card_id": "gigabyte-rtx5070-windforce-oc",
@@ -786,8 +786,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:55Z",
-        "price_checked_at_utc": "2026-12-22T13:16:58Z",
+        "attempted_at_utc": "2026-12-23T13:13:41Z",
+        "price_checked_at_utc": "2026-12-23T13:13:47Z",
         "collection_status": "success",
         "price_usd": 899.99,
         "currency": "USD",
@@ -800,12 +800,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "18e24cfee35ea637ab26b0a01a17011ac2c15a1bfd96da6ea00c64aa399f8122"
+        "source_sha256": "6f151a01f89342959639245f60838407678bae4fa3008c160bd472ea807c53f8"
       }
     },
     {
       "listing_id": "bhphoto-rtx5070",
-      "last_attempt_at_utc": "2026-12-22T13:16:55Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:43Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -839,12 +839,12 @@
     },
     {
       "listing_id": "microcenter-rx9060xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:57Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:43Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-rx9060xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-rx9060xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-d433e3e9eb2ccaaefe19",
         "listing_id": "microcenter-rx9060xt",
         "card_id": "gigabyte-rx9060xt-gaming-oc",
@@ -854,8 +854,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:16:57Z",
-        "price_checked_at_utc": "2026-12-22T13:17:00Z",
+        "attempted_at_utc": "2026-12-23T13:13:43Z",
+        "price_checked_at_utc": "2026-12-23T13:13:45Z",
         "collection_status": "success",
         "price_usd": 799.99,
         "currency": "USD",
@@ -868,17 +868,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "0182359a32d90108025f4ab7a4f88c0781aa1236175f16f73de14859b6e0035c"
+        "source_sha256": "d59121dedfe0e3484e1d77aa790fada86cea4fc9b4fe11e2c7ac54d09c3f4724"
       }
     },
     {
       "listing_id": "newegg-rx9060xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:57Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:45Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:newegg-rx9060xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:newegg-rx9060xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-197f45e7e02621b51eca",
         "listing_id": "newegg-rx9060xt",
         "card_id": "gigabyte-rx9060xt-gaming-oc",
@@ -888,8 +888,8 @@
         "seller": "Newegg",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:57Z",
-        "price_checked_at_utc": "2026-12-22T13:17:03Z",
+        "attempted_at_utc": "2026-12-23T13:13:45Z",
+        "price_checked_at_utc": "2026-12-23T13:13:54Z",
         "collection_status": "success",
         "price_usd": 759.99,
         "currency": "USD",
@@ -906,18 +906,18 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "95a3b6ab3160b40a0ffd0875fc8fd35230a1cc66034398b36dd4885e97f2d92f",
+        "source_sha256": "804e6877203b11ca4080fdee465f3faad6838049ed358f3022319c00579e9554",
         "observed_seller": "Newegg"
       }
     },
     {
       "listing_id": "bestbuy-rx9060xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:58Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:46Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-rx9060xt",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-rx9060xt",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-21b8efbb806ce4bc1f63",
         "listing_id": "bestbuy-rx9060xt",
         "card_id": "gigabyte-rx9060xt-gaming-oc",
@@ -927,8 +927,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:16:58Z",
-        "price_checked_at_utc": "2026-12-22T13:17:03Z",
+        "attempted_at_utc": "2026-12-23T13:13:46Z",
+        "price_checked_at_utc": "2026-12-23T13:13:55Z",
         "collection_status": "success",
         "price_usd": 759.99,
         "currency": "USD",
@@ -941,12 +941,12 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "172ec0376727971c07966a64836687c77b46f118608cf56ebf8d6899ca3daf72"
+        "source_sha256": "81025dc5334f91d25cbbb41084e2dfe5ddd9c693b41a7c37b9894c779c4afe46"
       }
     },
     {
       "listing_id": "bhphoto-rx9060xt",
-      "last_attempt_at_utc": "2026-12-22T13:16:59Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:47Z",
       "last_attempt_status": "identity_mismatch",
       "stale": true,
       "last_successful_observation": {
@@ -980,12 +980,12 @@
     },
     {
       "listing_id": "microcenter-pny-rtx5070ti-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:00Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:51Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-pny-rtx5070ti-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-pny-rtx5070ti-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-5db17a2877b7ce91f08b",
         "listing_id": "microcenter-pny-rtx5070ti-oc",
         "card_id": "pny-rtx5070ti-oc",
@@ -995,8 +995,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:00Z",
-        "price_checked_at_utc": "2026-12-22T13:17:03Z",
+        "attempted_at_utc": "2026-12-23T13:13:51Z",
+        "price_checked_at_utc": "2026-12-23T13:13:54Z",
         "collection_status": "success",
         "price_usd": 1549.99,
         "currency": "USD",
@@ -1009,17 +1009,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "87402100c2e6a3c4e5eae0d137c32815691b82103af2787e008988f9346c016f"
+        "source_sha256": "c49c5c68e3d76e3ee8738fe5a16c50bc2289ff13d79c83dde6050fdfdfc3dbf9"
       }
     },
     {
       "listing_id": "microcenter-msi-rtx5060-ventus-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:03Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:54Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-msi-rtx5060-ventus-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-msi-rtx5060-ventus-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-dbd26791337901542c7f",
         "listing_id": "microcenter-msi-rtx5060-ventus-oc",
         "card_id": "msi-rtx5060-ventus-oc",
@@ -1029,8 +1029,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:03Z",
-        "price_checked_at_utc": "2026-12-22T13:17:06Z",
+        "attempted_at_utc": "2026-12-23T13:13:54Z",
+        "price_checked_at_utc": "2026-12-23T13:13:56Z",
         "collection_status": "success",
         "price_usd": 529.99,
         "currency": "USD",
@@ -1043,17 +1043,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "cf121dcac06eddc8a8b32efde903918084a03aa1cc72b3b1601c1e64dad92f19"
+        "source_sha256": "bcb4c1a7de8c68a5db367fe32e7a9bd472729fd1031afe815e00945069971bb7"
       }
     },
     {
       "listing_id": "microcenter-pny-rtx5060ti-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:03Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:58Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-pny-rtx5060ti-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-pny-rtx5060ti-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-3b8dffea7a06ce80a8a5",
         "listing_id": "microcenter-pny-rtx5060ti-oc",
         "card_id": "pny-rtx5060ti-oc",
@@ -1063,8 +1063,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:03Z",
-        "price_checked_at_utc": "2026-12-22T13:17:06Z",
+        "attempted_at_utc": "2026-12-23T13:13:58Z",
+        "price_checked_at_utc": "2026-12-23T13:14:01Z",
         "collection_status": "success",
         "price_usd": 849.99,
         "currency": "USD",
@@ -1073,21 +1073,21 @@
         "coupon": null,
         "rebate": null,
         "availability": "in_stock",
-        "stock_quantity_display": "2",
+        "stock_quantity_display": "1",
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "6223f21fa7c68609ee031f9e03e5ce532bb52695258c2b0b611b578b298ea7f3"
+        "source_sha256": "75dcc9df1e1d6d57fc693065667a09f4c8b32769535e16bf5f1f743df55ffce9"
       }
     },
     {
       "listing_id": "microcenter-pny-rtx5070-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:11Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:54Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-pny-rtx5070-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-pny-rtx5070-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-e9ea8099ed98588cd163",
         "listing_id": "microcenter-pny-rtx5070-oc",
         "card_id": "pny-rtx5070-oc",
@@ -1097,8 +1097,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:11Z",
-        "price_checked_at_utc": "2026-12-22T13:17:14Z",
+        "attempted_at_utc": "2026-12-23T13:13:54Z",
+        "price_checked_at_utc": "2026-12-23T13:13:56Z",
         "collection_status": "success",
         "price_usd": 1049.99,
         "currency": "USD",
@@ -1111,17 +1111,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "3d7631aed29899125d4e2e55b51de1290989254304c7027da7a247af1907e551"
+        "source_sha256": "21152ba88401c772339e0f4d85e81f2f511cc1a38fbfa603a3b897b8ee5164ac"
       }
     },
     {
       "listing_id": "microcenter-pny-rtx5080-slim-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:11Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:58Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-pny-rtx5080-slim-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-pny-rtx5080-slim-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-80bc38d060cb8432d920",
         "listing_id": "microcenter-pny-rtx5080-slim-oc",
         "card_id": "pny-rtx5080-slim-oc",
@@ -1131,8 +1131,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:11Z",
-        "price_checked_at_utc": "2026-12-22T13:17:14Z",
+        "attempted_at_utc": "2026-12-23T13:13:58Z",
+        "price_checked_at_utc": "2026-12-23T13:14:01Z",
         "collection_status": "success",
         "price_usd": 2299.99,
         "currency": "USD",
@@ -1145,17 +1145,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "cb057b977fa8b4c02df24a8c5ef17ddcb635267528238e9a69278dabee6ac695"
+        "source_sha256": "78cf15620402730f1d06b2f7974ba0e88711aef06c45a5a2279e8a1d4514de09"
       }
     },
     {
       "listing_id": "microcenter-powercolor-rx9060xt-reaper",
-      "last_attempt_at_utc": "2026-12-22T13:17:06Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:56Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-powercolor-rx9060xt-reaper",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-powercolor-rx9060xt-reaper",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-a9a78316675044579802",
         "listing_id": "microcenter-powercolor-rx9060xt-reaper",
         "card_id": "powercolor-rx9060xt-reaper",
@@ -1165,8 +1165,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:06Z",
-        "price_checked_at_utc": "2026-12-22T13:17:11Z",
+        "attempted_at_utc": "2026-12-23T13:13:56Z",
+        "price_checked_at_utc": "2026-12-23T13:13:58Z",
         "collection_status": "success",
         "price_usd": 709.99,
         "currency": "USD",
@@ -1175,21 +1175,21 @@
         "coupon": null,
         "rebate": null,
         "availability": "in_stock",
-        "stock_quantity_display": "17",
+        "stock_quantity_display": "15",
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "5188f9fa4ea6ba127315edfc6714f0838584f7264a49a0f7364e40af2fe0a9b8"
+        "source_sha256": "f53e4a98da02887d29a875a20ccd8bbb5355d3384a7aeeae00a004869f8949cf"
       }
     },
     {
       "listing_id": "microcenter-powercolor-rx9070xt-reaper",
-      "last_attempt_at_utc": "2026-12-22T13:17:06Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:56Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:microcenter-powercolor-rx9070xt-reaper",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:microcenter-powercolor-rx9070xt-reaper",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-8abb91fe074e16f57335",
         "listing_id": "microcenter-powercolor-rx9070xt-reaper",
         "card_id": "powercolor-rx9070xt-reaper",
@@ -1199,8 +1199,8 @@
         "seller": "Micro Center",
         "condition": "new",
         "location": "Overland Park, KS",
-        "attempted_at_utc": "2026-12-22T13:17:06Z",
-        "price_checked_at_utc": "2026-12-22T13:17:11Z",
+        "attempted_at_utc": "2026-12-23T13:13:56Z",
+        "price_checked_at_utc": "2026-12-23T13:13:58Z",
         "collection_status": "success",
         "price_usd": 969.99,
         "currency": "USD",
@@ -1213,17 +1213,17 @@
         "fulfillment": "pickup",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "721373ece7276f3a38272ab3105d86c84dc3511311b174a19309e47e21a2d55d"
+        "source_sha256": "c50a97eb7e7c3ab3dffdb04f7c2278552b6f29807f81c380d0cdb1242ad323b6"
       }
     },
     {
       "listing_id": "bestbuy-pny-rtx5070ti-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:11Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:58Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bestbuy-pny-rtx5070ti-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bestbuy-pny-rtx5070ti-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-f5f23a2ae3075878da36",
         "listing_id": "bestbuy-pny-rtx5070ti-oc",
         "card_id": "pny-rtx5070ti-oc",
@@ -1233,8 +1233,8 @@
         "seller": "Best Buy",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:17:11Z",
-        "price_checked_at_utc": "2026-12-22T13:17:15Z",
+        "attempted_at_utc": "2026-12-23T13:13:58Z",
+        "price_checked_at_utc": "2026-12-23T13:14:01Z",
         "collection_status": "success",
         "price_usd": 1499.99,
         "currency": "USD",
@@ -1247,17 +1247,17 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "1e33352a997c368fbd60bddbdce0c5d4a543173db11df32127a1e9e87f85304d"
+        "source_sha256": "cd0a31fb3c0abf72f3ec25e3f75108c18aee8511d60ea77060244cfef644f0ff"
       }
     },
     {
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
-      "last_attempt_at_utc": "2026-12-22T13:17:11Z",
+      "last_attempt_at_utc": "2026-12-23T13:13:58Z",
       "last_attempt_status": "success",
       "stale": false,
       "last_successful_observation": {
-        "observation_id": "scheduled-20261222T131720Z-d654d2c2:bhphoto-pny-rtx5070ti-oc",
-        "run_id": "scheduled-20261222T131720Z-d654d2c2",
+        "observation_id": "scheduled-20261223T131411Z-2d77ac17:bhphoto-pny-rtx5070ti-oc",
+        "run_id": "scheduled-20261223T131411Z-2d77ac17",
         "offer_id": "offer-dd3a548558ffaebc7e03",
         "listing_id": "bhphoto-pny-rtx5070ti-oc",
         "card_id": "pny-rtx5070ti-oc",
@@ -1267,8 +1267,8 @@
         "seller": "B&H Photo",
         "condition": "new",
         "location": null,
-        "attempted_at_utc": "2026-12-22T13:17:11Z",
-        "price_checked_at_utc": "2026-12-22T13:17:15Z",
+        "attempted_at_utc": "2026-12-23T13:13:58Z",
+        "price_checked_at_utc": "2026-12-23T13:14:01Z",
         "collection_status": "success",
         "price_usd": 1499.99,
         "currency": "USD",
@@ -1281,7 +1281,7 @@
         "fulfillment": "unknown",
         "extraction_method": "direct_http_validated_product_offer_v1",
         "error": null,
-        "source_sha256": "4734f6229377e9175b5cb7ccc35c41d386043c11db01a1bd71a9279b64a107ed"
+        "source_sha256": "220e897e3ecba3426472f3fabdfaffbde91dc69d5edbbd03ebe68d1ecb6039c6"
       }
     }
   ]
