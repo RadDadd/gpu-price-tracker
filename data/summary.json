@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-24T13:21:14Z",
+  "generated_at_utc": "2026-12-25T13:22:43Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -187,7 +187,7 @@
     {
       "listing_id": "microcenter-pny-rtx5060ti-oc",
       "price_usd": 849.99,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "previous_check_change_usd": 0.0
     },
     {
