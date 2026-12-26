@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-25T13:22:43Z",
+  "generated_at_utc": "2026-12-26T13:21:10Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -84,9 +84,9 @@
     },
     {
       "listing_id": "newegg-rtx5060",
-      "price_usd": 499.99,
-      "availability": "out_of_stock",
-      "previous_check_change_usd": 0.0
+      "price_usd": null,
+      "availability": "unknown",
+      "previous_check_change_usd": null
     },
     {
       "listing_id": "bestbuy-rtx5060",
