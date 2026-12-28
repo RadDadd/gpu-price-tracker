@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-27T13:16:39Z",
+  "generated_at_utc": "2026-12-28T13:17:10Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -103,7 +103,7 @@
     {
       "listing_id": "microcenter-rtx5060ti",
       "price_usd": 769.99,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "previous_check_change_usd": 0.0
     },
     {
