@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-30T13:21:53Z",
+  "generated_at_utc": "2026-12-31T13:14:25Z",
   "status": "partial",
   "comparison_rule": "Previous successful observation of the exact same offer; no baseline yields null.",
   "comparisons": [
@@ -216,15 +216,15 @@
     },
     {
       "listing_id": "bestbuy-pny-rtx5070ti-oc",
-      "price_usd": 1489.99,
+      "price_usd": 1482.99,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -7.0
     },
     {
       "listing_id": "bhphoto-pny-rtx5070ti-oc",
-      "price_usd": 1489.99,
+      "price_usd": 1482.16,
       "availability": "in_stock",
-      "previous_check_change_usd": 0.0
+      "previous_check_change_usd": -7.83
     }
   ]
 }
